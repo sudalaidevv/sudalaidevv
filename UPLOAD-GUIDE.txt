@@ -1,0 +1,16 @@
+GITHUB PROFILE PACKAGE — sudalaidevv
+
+UPLOAD:
+1. Extract the ZIP.
+2. Open the sudalaidevv-github-profile folder.
+3. Upload its contents (README.md, assets, .github, projects) to https://github.com/sudalaidevv/sudalaidevv.
+4. Keep README.md, assets, and .github at the repository root.
+5. Commit changes.
+
+PROJECT LINKS:
+- Replace YOUR_PORTFOLIO_LIVE_URL, YOUR_MOVIE_BOOKING_LIVE_URL, YOUR_SHOPNOW_LIVE_URL, and YOUR_SKILLBRIDGE_LIVE_URL in README.md with the actual deployed URLs.
+- Code buttons link to the corresponding GitHub repositories. Check each repository name and update the link if needed.
+- The projects folders currently contain guide files only, not the full source code.
+
+STYLE:
+GitHub profile READMEs render HTML tables and badge images, but do not execute custom CSS or animated HTML icons. The cards use the dark/purple style and badge icons for a similar static look.
