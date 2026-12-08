@@ -76,14 +76,7 @@
       <br /><br />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
     </td>
-    <td width="50%" valign="top">
-      <h3>🤖 SkillBridge AI</h3>
-      <p>AI-focused learning project.</p>
-      <a href="YOUR_SKILLBRIDGE_LIVE_URL"><img src="https://img.shields.io/badge/LIVE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
-      <a href="https://github.com/sudalaidevv?tab=repositories"><img src="https://img.shields.io/badge/CODE-242938?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
+    
   </tr>
 </table>
 
