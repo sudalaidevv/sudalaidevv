@@ -41,15 +41,15 @@ Building practical web experiences with Python and modern frontend tools.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/My-Portfolio"><img src="assets/project-cards/my-portfolio.svg" width="100%" alt="My Portfolio project card" /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/Movie-Ticket-Booking"><img src="assets/project-cards/movie-ticket-booking.svg" width="100%" alt="Movie Ticket Booking project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/My-Portfolio"><img src="assets/project-cards/my-portfolio-cube-motion.svg" width="100%" alt="My Portfolio project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/Movie-Ticket-Booking"><img src="assets/project-cards/movie-ticket-booking-cube-motion.svg" width="100%" alt="Movie Ticket Booking project card" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/shopping-website"><img src="assets/project-cards/shopping-website.svg" width="100%" alt="shopping-website project card" /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/JavaScript-task"><img src="assets/project-cards/javascript-task.svg" width="100%" alt="JavaScript-task project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/shopping-website"><img src="assets/project-cards/shopping-website-cube-motion.svg" width="100%" alt="shopping-website project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/JavaScript-task"><img src="assets/project-cards/javascript-task-cube-motion.svg" width="100%" alt="JavaScript-task project card" /></a></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks.svg" width="50%" alt="Python-Tasks project card" /></a></td>
+    <td colspan="2" align="center"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks-cube-motion.svg" width="50%" alt="Python-Tasks project card" /></a></td>
   </tr>
 </table>
 
