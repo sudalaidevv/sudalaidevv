@@ -18,8 +18,8 @@
     <path d="M36 14h636" stroke="url(#shine)" stroke-width="3" stroke-linecap="round"/>
     <circle cx="655" cy="54" r="3" fill="#60A5FA" opacity=".9"></circle>
     <circle cx="631" cy="54" r="3" fill="#38BDF8" opacity=".7"/>
-    <rect x="42" y="42" width="174" height="28" rx="14" fill="#60A5FA" fill-opacity=".15" stroke="#60A5FA" stroke-opacity=".55"/>
-    <text x="129" y="61" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#60A5FA">PYTHON PRACTICE</text>
+    <rect x="42" y="42" width="210" height="28" rx="14" fill="#60A5FA" fill-opacity=".15" stroke="#60A5FA" stroke-opacity=".55"/>
+    <text x="147" y="61" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing="0.4" fill="#60A5FA">PYTHON PRACTICE</text>
     <text x="42" y="119" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#F5F7FF">Python-Tasks</text>
     <text x="42" y="153" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#B7C0D4">Python practice programs and problem-solving exercises.</text>
     <text x="42" y="190" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#8792AA">BUILT WITH</text>
