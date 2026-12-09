@@ -29,7 +29,7 @@ Building practical web experiences with Python and modern frontend tools.
 
 <div align="center">
 
-<img src="assets/skills-marquee.svg?v=2" width="100%" alt="Animated horizontal skill logos: HTML, CSS, JavaScript, React, Python, Django, MySQL, Git, GitHub, and VS Code" />
+<img src="assets/skills-marquee.svg?raw=true&v=2" width="100%" alt="Animated horizontal skill logos: HTML, CSS, JavaScript, React, Python, Django, MySQL, Git, GitHub, and VS Code" />
 
 <sub>Frontend · Backend · Database · Developer tools</sub>
 
@@ -41,15 +41,15 @@ Building practical web experiences with Python and modern frontend tools.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/My-Portfolio"><img src="assets/project-cards/my-portfolio-cube-motion.svg?v=2" width="100%" alt="My Portfolio project card" /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/Movie-Ticket-Booking"><img src="assets/project-cards/movie-ticket-booking-cube-motion.svg?v=2" width="100%" alt="Movie Ticket Booking project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/My-Portfolio"><img src="assets/project-cards/my-portfolio-cube-motion.svg?raw=true&v=2" width="100%" alt="My Portfolio project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/Movie-Ticket-Booking"><img src="assets/project-cards/movie-ticket-booking-cube-motion.svg?raw=true&v=2" width="100%" alt="Movie Ticket Booking project card" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/shopping-website"><img src="assets/project-cards/shopping-website-cube-motion.svg?v=2" width="100%" alt="shopping-website project card" /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/JavaScript-task"><img src="assets/project-cards/javascript-task-cube-motion.svg?v=2" width="100%" alt="JavaScript-task project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/shopping-website"><img src="assets/project-cards/shopping-website-cube-motion.svg?raw=true&v=2" width="100%" alt="shopping-website project card" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/JavaScript-task"><img src="assets/project-cards/javascript-task-cube-motion.svg?raw=true&v=2" width="100%" alt="JavaScript-task project card" /></a></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks-cube-motion.svg?v=2" width="50%" alt="Python-Tasks project card" /></a></td>
+    <td colspan="2" align="center"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks-cube-motion.svg?raw=true&v=2" width="50%" alt="Python-Tasks project card" /></a></td>
   </tr>
 </table>
 
