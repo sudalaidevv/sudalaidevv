@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Sudalaimani — AI Python Full Stack Developer" />
+<img src="assets/github-banner-animated.svg" width="100%" alt="Sudalaimani — AI Python Full Stack Developer" />
 
 # Hey, I'm Sudalaimani 👋
 
