@@ -49,8 +49,7 @@ Building practical web experiences with Python and modern frontend tools.
     <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/JavaScript-task"><img src="assets/project-cards/javascript-task.svg" width="100%" alt="JavaScript-task project card" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks.svg" width="100%" alt="Python-Tasks project card" /></a></td>
-    <td width="50%" valign="top"><img src="assets/project-cards/skillbridge-ai.svg" width="100%" alt="SkillBridge AI future project card" /></td>
+    <td colspan="2" align="center"><a href="https://github.com/sudalaidevv/Python-Tasks"><img src="assets/project-cards/python-tasks.svg" width="50%" alt="Python-Tasks project card" /></a></td>
   </tr>
 </table>
 
