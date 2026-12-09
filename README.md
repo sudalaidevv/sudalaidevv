@@ -2,7 +2,7 @@
 
 <img src="assets/github-banner-animated.svg" width="100%" alt="Sudalaimani — AI Python Full Stack Developer" />
 
-# Hey, I'm Sudalaimani 👋
+<div align="center"><img src="assets/profile-greeting-typing.svg" width="100%" alt="Hey, I’m Sudalaimani waving" /></div>
 
 <img src="assets/developer-role-animated.svg" width="100%" alt="AI Python Full Stack Developer" />
 
