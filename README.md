@@ -4,7 +4,7 @@
 
 # Hey, I'm Sudalaimani 👋
 
-### AI Python Full Stack Developer
+<img src="assets/developer-role-animated.svg" width="100%" alt="AI Python Full Stack Developer" />
 
 Building practical web experiences with Python and modern frontend tools.
 
