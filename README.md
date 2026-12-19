@@ -38,24 +38,46 @@ Building practical web experiences with Python and modern frontend tools.
 ---
 
 ## 🗂️ Projects
+
+
 <table>
   <tr>
+    <td width="50%" valign="top">
+     <a href="https://github.com/sudalaidevv/Kaizen-AI">
+  <img src="https://raw.githubusercontent.com/sudalaidevv/sudalaidevv/main/assets/project-cards/kaizen-ai-assistant-cube-motion.svg" width="100%" alt="KAIZEN AI Assistant Project Card" />
+</a>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sudalaidevv/My-Portfolio">
         <img src="assets/project-cards/my-portfolio-cube-motion.svg?raw=true&v=3" width="100%" alt="My Portfolio project card" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sudalaidevv/Movie-Ticket-Booking">
         <img src="assets/project-cards/movie-ticket-booking-cube-motion.svg?raw=true&v=3" width="100%" alt="Movie Ticket Booking project card" />
       </a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sudalaidevv/shopping-website">
+        <img src="assets/project-cards/shopping-website-cube-motion.svg?raw=true&v=3" width="100%" alt="Shopping Website project card" />
+      </a>
+    </td>
   </tr>
-
-  <tr>     <td width="50%" valign="top">       <a href="https://github.com/sudalaidevv/shopping-website">         <img src="assets/project-cards/shopping-website-cube-motion.svg?raw=true&v=3" width="100%" alt="Shopping Website project card" />       </a>     </td>     <td width="50%" valign="top">       <a href="https://github.com/sudalaidevv/JavaScript-task">         <img src="assets/project-cards/javascript-task-cube-motion.svg?raw=true&v=3" width="100%" alt="JavaScript Tasks project card" />       </a>     </td>   </tr>
-
-  <tr>     <td width="50%" valign="top">       <a href="https://github.com/sudalaidevv/Python-Tasks">         <img src="assets/project-cards/python-tasks-cube-motion.svg?raw=true&v=3" width="100%" alt="Python Tasks project card" />       </a>     </td>     <td width="50%" valign="top">       <a href="https://github.com/sudalaidevv/Kaizen-AI">         <img src="assets/project-cards/kaizen-ai-assistant-cube-motion.svg?raw=true&v=1" width="100%" alt="KAIZEN AI Assistant project card" />       </a>     </td>   </tr> </table>
-
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sudalaidevv/JavaScript-task">
+        <img src="assets/project-cards/javascript-task-cube-motion.svg?raw=true&v=3" width="100%" alt="JavaScript Tasks project card" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sudalaidevv/Python-Tasks">
+        <img src="assets/project-cards/python-tasks-cube-motion.svg?raw=true&v=3" width="100%" alt="Python Tasks project card" />
+      </a>
+    </td>
+  </tr>
+</table>
 ## 📊 GitHub Activity
 
 <div align="center">
